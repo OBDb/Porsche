@@ -3466,7 +3466,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "195D"}, "freq": 0.25,
   "signals": [
-    {"id": "PORSCHE_BRAKE_P_7E0_7E0", "path": "Control", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Brake pressure"}
+    {"id": "PORSCHE_BRAKE_P_7E0_V2", "path": "Control", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Brake pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "197C"}, "freq": 1,
   "signals": [
